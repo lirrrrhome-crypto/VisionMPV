@@ -2,7 +2,7 @@
 
 面向电视、投影和家庭影院的影音播放器，全面支持 Windows、macOS（Apple 芯片）、Linux、Android 手机/平板、iOS 与 Android TV 大屏。可用遥控器浏览海报墙、选集、续播和切换直播频道，也支持在电脑上拖放文件、调整字幕与画质。
 
-> 当前发布版本：**v1.38.6**。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.38.7**。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 主要功能
 
@@ -26,31 +26,31 @@
 
 ## 下载与使用
 
-在 [Releases](../../releases/tag/v1.38.6) 下载 **v1.38.6 正式版**：
+在 [Releases](../../releases/tag/v1.38.7) 下载 **v1.38.7 正式版**：
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| Windows x64 | `VisionMPV_Setup_v1.38.6.exe` | Windows 安装程序 |
-| Windows x64 | `VisionMPV_v1.38.6.zip` | Windows 便携压缩包 |
-| macOS（Apple 芯片） | `VisionMPV_v1.38.6_macOS_arm64.dmg` | 苹果双公证磁盘镜像 |
-| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.6.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.38.6.apk` | 双架构（arm64-v8a + armeabi-v7a） |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.6-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore） |
-| Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.6.apk` | 双架构电视大屏版（支持原生 4K UI） |
-| 全端校验 | `VisionMPV_v1.38.6.sha256` | 以上 7 个完整安装包的 SHA-256 校验值 |
+| Windows x64 | `VisionMPV_Setup_v1.38.7.exe` | Windows 安装程序 |
+| Windows x64 | `VisionMPV_v1.38.7.zip` | Windows 便携压缩包 |
+| macOS（Apple 芯片） | `VisionMPV_v1.38.7_macOS_arm64.dmg` | 苹果双公证磁盘镜像 |
+| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.38.7.apk` | 双架构（arm64-v8a + armeabi-v7a） |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.7-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore） |
+| Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.7.apk` | 双架构电视大屏版（支持原生 4K UI） |
+| 全端校验 | `VisionMPV_v1.38.7.sha256` | 以上 7 个完整安装包的 SHA-256 校验值 |
 
 下载后可用 PowerShell 或终端核对文件：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.38.6.exe -Algorithm SHA256
-Get-FileHash .\VisionMPV_v1.38.6.zip -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.7.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_v1.38.7.zip -Algorithm SHA256
 ```
 
-将输出的哈希值与 `VisionMPV_v1.38.6.sha256` 中对应文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
+将输出的哈希值与 `VisionMPV_v1.38.7.sha256` 中对应文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
 
 ## macOS 版（Apple 芯片）
 
-当前 Mac 版本 **1.38.6**，已通过苹果双公证。在 [v1.38.6 发布页](../../releases/tag/v1.38.6) 下载 `VisionMPV_v1.38.6_macOS_arm64.dmg`（已安装用户支持应用内一键自动更新）。
+当前 Mac 版本 **1.38.7**，已通过苹果双公证。在 [v1.38.7 发布页](../../releases/tag/v1.38.7) 下载 `VisionMPV_v1.38.7_macOS_arm64.dmg`（已安装用户支持应用内一键自动更新）。
 
 - **系统要求**：M 系列芯片的 Mac，macOS 15 或更新版本；不支持 Intel 芯片的 Mac。
 - **安装**：打开 dmg，把 VisionMPV.app 拖到“应用程序”，再从“应用程序”里打开。第一次打开时 macOS 会确认是否打开从网上下载的 App，点“打开”即可。dmg 里的“先读我.txt”写了快捷键、设置和日志的位置。
@@ -61,7 +61,7 @@ Get-FileHash .\VisionMPV_v1.38.6.zip -Algorithm SHA256
 下载后可在“终端”核对文件，结果应与发布页写明的 SHA-256 一致：
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.6_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.7_macOS_arm64.dmg
 ```
 
 ## 常用按键
