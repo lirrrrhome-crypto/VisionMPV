@@ -33,12 +33,11 @@
 | Windows x64 | `VisionMPV_Setup_v1.38.6.exe` | Windows 安装程序 |
 | Windows x64 | `VisionMPV_v1.38.6.zip` | Windows 便携压缩包 |
 | macOS（Apple 芯片） | `VisionMPV_v1.38.6_macOS_arm64.dmg` | 苹果双公证磁盘镜像 |
-| macOS（Apple 芯片） | `VisionMPV_v1.38.6_macOS_arm64_Update.zip` | macOS 应用内自动更新包 |
 | Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.6.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
 | Android 手机 / 平板 | `VisionMPV-Android-v1.38.6.apk` | 双架构（arm64-v8a + armeabi-v7a） |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.6-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore） |
 | Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.6.apk` | 双架构电视大屏版（支持原生 4K UI） |
-| 全端校验 | `VisionMPV_v1.38.6.sha256` | 全部安装包的 SHA-256 校验值 |
+| 全端校验 | `VisionMPV_v1.38.6.sha256` | 以上 7 个完整安装包的 SHA-256 校验值 |
 
 下载后可用 PowerShell 或终端核对文件：
 
