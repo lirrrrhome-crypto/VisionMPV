@@ -1,8 +1,8 @@
 # 视界 MPV（VisionMPV）· 杜比视界播放器
 
-面向电视、投影和家庭影院的影音播放器，支持 Windows 和 Apple 芯片的 Mac（见下方“macOS 版”一节）。可用遥控器浏览海报墙、选集、续播和切换直播频道，也支持在电脑上拖放文件、调整字幕与画质。
+面向电视、投影和家庭影院的影音播放器，全面支持 Windows、macOS（Apple 芯片）、Linux、Android 手机/平板、iOS 与 Android TV 大屏。可用遥控器浏览海报墙、选集、续播和切换直播频道，也支持在电脑上拖放文件、调整字幕与画质。
 
-> 当前发布版本：**v1.37**。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.38.6**。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 主要功能
 
@@ -26,37 +26,43 @@
 
 ## 下载与使用
 
-在 [Releases](../../releases) 下载 v1.37：
+在 [Releases](../../releases/tag/v1.38.6) 下载 **v1.38.6 正式版**：
 
-| 文件 | 用途 |
-| --- | --- |
-| `VisionMPV_Setup_v1.37.exe` | Windows 安装程序 |
-| `VisionMPV_v1.37.zip` | 压缩包版本 |
-| `VisionMPV_v1.37.sha256` | 两个文件的 SHA-256 校验值 |
+| 平台 | 文件 | 说明 |
+| --- | --- | --- |
+| Windows x64 | `VisionMPV_Setup_v1.38.6.exe` | Windows 安装程序 |
+| Windows x64 | `VisionMPV_v1.38.6.zip` | Windows 便携压缩包 |
+| macOS（Apple 芯片） | `VisionMPV_v1.38.6_macOS_arm64.dmg` | 苹果双公证磁盘镜像 |
+| macOS（Apple 芯片） | `VisionMPV_v1.38.6_macOS_arm64_Update.zip` | macOS 应用内自动更新包 |
+| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.6.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.38.6.apk` | 双架构（arm64-v8a + armeabi-v7a） |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.6-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore） |
+| Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.6.apk` | 双架构电视大屏版（支持原生 4K UI） |
+| 全端校验 | `VisionMPV_v1.38.6.sha256` | 全部安装包的 SHA-256 校验值 |
 
-下载后可用 PowerShell 核对文件：
+下载后可用 PowerShell 或终端核对文件：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.37.exe -Algorithm SHA256
-Get-FileHash .\VisionMPV_v1.37.zip -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.6.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_v1.38.6.zip -Algorithm SHA256
 ```
 
-将输出的哈希值与 `.sha256` 文件对应的文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
+将输出的哈希值与 `VisionMPV_v1.38.6.sha256` 中对应文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
 
 ## macOS 版（Apple 芯片）
 
-当前 Mac 版本 **1.36.3**，已通过苹果公证。在 [Mac 版发布页](../../releases/tag/v1.36.3-mac) 下载 `VisionMPV_v1.36.3_macOS_arm64.dmg`。
+当前 Mac 版本 **1.38.6**，已通过苹果双公证。在 [v1.38.6 发布页](../../releases/tag/v1.38.6) 下载 `VisionMPV_v1.38.6_macOS_arm64.dmg`（已安装用户支持应用内一键自动更新）。
 
 - **系统要求**：M 系列芯片的 Mac，macOS 15 或更新版本；不支持 Intel 芯片的 Mac。
 - **安装**：打开 dmg，把 VisionMPV.app 拖到“应用程序”，再从“应用程序”里打开。第一次打开时 macOS 会确认是否打开从网上下载的 App，点“打开”即可。dmg 里的“先读我.txt”写了快捷键、设置和日志的位置。
 - **能用的**：海报墙（本地片库、多台 Emby / Jellyfin / 飞牛影视合库）、蓝光原盘 ISO / BDMV 与 BD-J 菜单、DVD、内封 / 外挂 / 在线字幕、全景声 / DTS:X 扬声器渲染与多声道虚拟声卡、HDR 与杜比视界（视界原生或 CB1 引擎，支持 Profile 7 增强层合成）、多语言与视界中心、刷新率跟随影片、手机遥控、电视直播。
-- **暂不支持**：在线检查更新（新版请到发布页下载后替换）、杜比视界电视直通、RTX HDR、ASIO、TrueHD / DTS-HD 源码直通。外接电视和显示器上的刷新率切换与 HDR 还没有实测，欢迎反馈。
+- **暂不支持**：杜比视界电视直通、RTX HDR、ASIO、TrueHD / DTS-HD 源码直通。外接电视和显示器上的刷新率切换与 HDR 还没有实测，欢迎反馈。
 - **快捷键**：Windows 上用 Ctrl 的键在 Mac 上多数改成 ⌘（如 ⌘O 打开文件）；W、T、K、F 等单键与 Windows 相同。
 
 下载后可在“终端”核对文件，结果应与发布页写明的 SHA-256 一致：
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.36.3_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.6_macOS_arm64.dmg
 ```
 
 ## 常用按键
