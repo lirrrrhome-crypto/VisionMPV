@@ -2,7 +2,7 @@
 
 面向电视、投影和家庭影院的影音播放器，全面支持 Windows、macOS（Apple 芯片）、Linux、Android 手机/平板、iOS 与 Android TV 大屏。可用遥控器浏览海报墙、选集、续播和切换直播频道，也支持在电脑上拖放文件、调整字幕与画质。
 
-> 当前发布版本：PC 桌面端 **v1.38.8**（移动端 / Android TV 沿用 **v1.38.7**）。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：PC 桌面端与移动端（Android / iOS）**v1.38.8**（Android TV / Linux 沿用 **v1.38.7**）。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 主要功能
 
@@ -26,7 +26,7 @@
 
 ## 下载与使用
 
-在 [Releases](../../releases/tag/v1.38.8) 下载 PC 桌面端 **v1.38.8 正式版**（移动端、Android TV 与 Linux 沿用 [v1.38.7](../../releases/tag/v1.38.7)）：
+在 [Releases](../../releases/tag/v1.38.8) 下载 PC 桌面端与移动端 **v1.38.8 正式版**（Android TV 与 Linux 沿用 [v1.38.7](../../releases/tag/v1.38.7)）：
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
@@ -34,10 +34,10 @@
 | Windows x64 | `VisionMPV_v1.38.8.zip` | Windows 便携压缩包（v1.38.8） |
 | macOS（Apple 芯片） | `VisionMPV_v1.38.8_macOS_arm64.dmg` | 苹果双公证磁盘镜像（v1.38.8） |
 | Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.38.7.apk` | 双架构（arm64-v8a + armeabi-v7a） |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.7-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore） |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.38.8.apk` | 双架构（arm64-v8a + armeabi-v7a，v1.38.8） |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.8-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore，v1.38.8） |
 | Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.7.apk` | 双架构电视大屏版（支持原生 4K UI） |
-| PC 端校验 | `VisionMPV_v1.38.8.sha256` | PC 桌面端（Windows / macOS）v1.38.8 校验值（其余平台见 v1.38.7） |
+| 校验清单 | `VisionMPV_v1.38.8.sha256` | PC 桌面端与移动端（Windows / macOS / Android / iOS）v1.38.8 校验值（其余平台见 v1.38.7） |
 
 下载后可用 PowerShell 或终端核对文件：
 
