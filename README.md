@@ -30,23 +30,23 @@
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| Windows x64 | `VisionMPV_Setup_v1.38.8.exe` | Windows 安装程序（v1.38.8） |
-| Windows x64 | `VisionMPV_v1.38.8.zip` | Windows 便携压缩包（v1.38.8） |
+| Windows x64 | `VisionMPV_Setup_v1.38.10.exe` | Windows 安装程序（v1.38.8） |
+| Windows x64 | `VisionMPV_v1.38.10.zip` | Windows 便携压缩包（v1.38.8） |
 | macOS（Apple 芯片） | `VisionMPV_v1.38.8_macOS_arm64.dmg` | 苹果双公证磁盘镜像（v1.38.8） |
 | Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
 | Android 手机 / 平板 | `VisionMPV-Android-v1.38.8.apk` | 双架构（arm64-v8a + armeabi-v7a，v1.38.8） |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.8-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore，v1.38.8） |
 | Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.7.apk` | 双架构电视大屏版（支持原生 4K UI） |
-| 校验清单 | `VisionMPV_v1.38.8.sha256` | PC 桌面端与移动端（Windows / macOS / Android / iOS）v1.38.8 校验值（其余平台见 v1.38.7） |
+| 校验清单 | `VisionMPV_v1.38.10.sha256` | PC 桌面端与移动端（Windows / macOS / Android / iOS）v1.38.8 校验值（其余平台见 v1.38.7） |
 
 下载后可用 PowerShell 或终端核对文件：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.38.8.exe -Algorithm SHA256
-Get-FileHash .\VisionMPV_v1.38.8.zip -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.10.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_v1.38.10.zip -Algorithm SHA256
 ```
 
-将输出的哈希值与 `VisionMPV_v1.38.8.sha256` 中对应文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
+将输出的哈希值与 `VisionMPV_v1.38.10.sha256` 中对应文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
 
 ## macOS 版（Apple 芯片）
 
