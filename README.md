@@ -71,7 +71,7 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.38.10_macOS_arm64.dmg
 | I | 信息面板 | K | 设置 |
 | F | 全屏 / 窗口 | Ctrl+K（Mac 为 ⌘K） | 在设置里搜索 |
 
-按键都能在设置里改。更多用法见 [使用指南](https://mpv.xiuzhentang.com/guide)。
+按键都能在设置里改。各平台的功能见 [功能介绍](docs/功能介绍.md)，具体用法见 [使用指南](https://mpv.xiuzhentang.com/guide)。
 
 ## 反馈
 
