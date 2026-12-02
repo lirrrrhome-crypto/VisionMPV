@@ -1,20 +1,21 @@
-# 视界 MPV（VisionMPV）· 杜比视界播放器
+# 视界 MPV（VisionMPV）· 全平台杜比视界播放器
 
-面向电视、投影和家庭影院的影音播放器，全面支持 Windows、macOS（Apple 芯片）、Linux、Android 手机/平板、iOS 与 Android TV 大屏。可用遥控器浏览海报墙、选集、续播和切换直播频道，也支持在电脑上拖放文件、调整字幕与画质。
+为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 便携版。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
 
-> 当前发布版本：PC 桌面端与移动端（Android / iOS）**v1.38.8**（Android TV / Linux 沿用 **v1.38.7**）。本仓库先提供应用介绍和安装包；源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.38.10**（Windows、macOS、Android、iOS、Android TV；Linux 便携版沿用 v1.38.7）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 主要功能
 
-- **片库与播放**：本地电影、剧集和音乐海报墙；读取 NFO 与封面；观看进度、书签、进度预览、追剧连播和片头片尾跳过。
-- **Emby**：连接媒体库，按设置同步观看进度、已看状态与收藏；可优先读取映射的本地或共享路径。
-- **蓝光与 DVD**：打开 ISO、BDMV 或 VIDEO_TS；在兼容的原盘上使用光盘菜单。
-- **杜比视界与 HDR**：针对不同片源选择输出或映射方案；在兼容的 NVIDIA HDMI 链路上向支持标准杜比视界的电视输出画面及动态元数据。具体支持取决于片源、显卡、驱动、连接链路和显示设备。
-- **音频**：全景声渲染、mpv 原生解码或源码直通；按扬声器布局及设备能力选择 HDMI、ASIO 等输出。
-- **电视直播**：导入自备频道列表和节目单，浏览频道、切换线路，并在直播源支持时使用回看。
-- **遥控与设置**：电视遥控器操作、同一局域网的手机遥控、浏览器设置中心、配置备份和中文播放信息面板。
-
-更完整的功能与操作入口见 [详细功能介绍](docs/功能介绍.md)。
+- **海报墙片库**：本地文件夹、NAS、网盘里的电影、剧集和音乐合成一个海报墙，读取 NFO 与封面，记住观看进度，追剧连播，跳过片头片尾。
+- **媒体服务器**：Emby、Jellyfin、Plex、飞牛影视可以加好几台合成一个片库，进度、已看和收藏同步回服务器；同一部片有多个版本时可以自己选。
+- **网盘与 NAS**：115、夸克、UC、阿里、百度、123 等网盘扫码或登录添加，生成 STRM 入库后直接播放；SMB、WebDAV、NFS 的 NAS 填 IP 就能加。
+- **蓝光与 DVD**：直接播放 ISO、BDMV 和 VIDEO_TS，支持原盘菜单（含 BD-J）、章节和多版本原盘。
+- **杜比视界与 HDR**：视界原生或 CB1 映射，双层杜比视界 FEL 合成，A/B 画质对比（一键切换或左右分屏）；Windows 上可在兼容的显卡和电视上直出杜比视界。
+- **画质增强**：AI 超分、显卡视频超分、运动插帧、SDR 转 HDR、显示器校准，可选 madVR（Windows）。
+- **声音**：全景声 / DTS:X 渲染、源码直通功放、低音补偿（BEQ）。
+- **字幕与弹幕**：在线下载字幕、双语字幕、字幕进黑边、换字体；B 站等弹幕。
+- **电视直播与音乐**：导入频道列表和节目单，支持回看；音乐专辑和歌词。
+- **遥控与多设备**：电视遥控器、同一局域网的手机遥控，设置可备份，多台设备同步进度。
 
 ## 界面预览
 
@@ -24,59 +25,54 @@
 
 ![电视直播](screenshots/电视直播页.png)
 
-## 下载与使用
+## 下载
 
-在 [Releases](../../releases/tag/v1.38.8) 下载 PC 桌面端与移动端 **v1.38.8 正式版**（Android TV 与 Linux 沿用 [v1.38.7](../../releases/tag/v1.38.7)）：
+在 [Releases](../../releases) 下载，或到官网 <https://mpv.xiuzhentang.com>。
 
-| 平台 | 文件 | 说明 |
-| --- | --- | --- |
-| Windows x64 | `VisionMPV_Setup_v1.38.10.exe` | Windows 安装程序（v1.38.8） |
-| Windows x64 | `VisionMPV_v1.38.10.zip` | Windows 便携压缩包（v1.38.8） |
-| macOS（Apple 芯片） | `VisionMPV_v1.38.8_macOS_arm64.dmg` | 苹果双公证磁盘镜像（v1.38.8） |
-| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | Linux 便携版（Ubuntu 24.04 及兼容发行版） |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.38.8.apk` | 双架构（arm64-v8a + armeabi-v7a，v1.38.8） |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.8-unsigned.ipa` | 未签名 IPA（自签 / TrollStore / SideStore，v1.38.8） |
-| Android TV 大屏 | `VisionMPV-AndroidTV-v1.38.7.apk` | 双架构电视大屏版（支持原生 4K UI） |
-| 校验清单 | `VisionMPV_v1.38.10.sha256` | PC 桌面端与移动端（Windows / macOS / Android / iOS）v1.38.8 校验值（其余平台见 v1.38.7） |
+| 平台 | 文件 | 发布页 | 说明 |
+| --- | --- | --- | --- |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.10.exe` | [v1.38.10](../../releases/latest) | 安装程序 |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.10.zip` | [v1.38.10](../../releases/latest) | 便携压缩包，解压即用 |
+| macOS（Apple 芯片） | `VisionMPV_v1.38.10_macOS_arm64.dmg` | [v1.38.10](../../releases/latest) | 已通过苹果公证 |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | 未签名，需自签 / TrollStore / SideStore |
+| Android TV | `VisionMPV-AndroidTV-v1.38.10.apk` | [tv-v1.38.10](../../releases/tag/tv-v1.38.10) | 电视大屏版，原生 4K 界面 |
+| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | [v1.38.7](../../releases/tag/v1.38.7) | 便携版（Ubuntu 24.04 及兼容发行版） |
 
-下载后可用 PowerShell 或终端核对文件：
+已安装的 Windows 和 Mac 版会提示更新，可以在应用里一键升级。
+
+### 各平台说明
+
+- **Windows**：安装版和便携版的设置互不影响。杜比视界电视直出、RTX HDR、ASIO、madVR 只在 Windows 上有。
+- **macOS**：需要 M 系列芯片和 macOS 26 或更新版本，不支持 Intel 芯片的 Mac。打开 dmg，把 VisionMPV.app 拖到“应用程序”再打开。暂不支持杜比视界电视直出、RTX HDR、ASIO 和 TrueHD / DTS-HD 源码直通。快捷键里的 Ctrl 多数换成 ⌘（如 ⌘O 打开文件），W、T、K、F 等单键和 Windows 一样。
+- **Android / iOS / Android TV**：可以单独当播放器用，也可以连上电脑上的视界 MPV，直接看电脑上的海报墙片库。
+
+### 核对文件
+
+文件的 SHA-256 写在各发布页的 `.sha256` 文件里。Windows 用 PowerShell，Mac 用“终端”：
 
 ```powershell
 Get-FileHash .\VisionMPV_Setup_v1.38.10.exe -Algorithm SHA256
-Get-FileHash .\VisionMPV_v1.38.10.zip -Algorithm SHA256
 ```
-
-将输出的哈希值与 `VisionMPV_v1.38.10.sha256` 中对应文件名逐项比较。杜比视界直通、全景声与原盘菜单等功能依赖相应硬件、系统环境和片源；播放时按 **I** 可查看当前实际输出。
-
-## macOS 版（Apple 芯片）
-
-当前 Mac 版本 **1.38.8**，已通过苹果双公证。在 [v1.38.8 发布页](../../releases/tag/v1.38.8) 下载 `VisionMPV_v1.38.8_macOS_arm64.dmg`（已安装用户支持应用内一键自动更新）。
-
-- **系统要求**：M 系列芯片的 Mac，macOS 15 或更新版本；不支持 Intel 芯片的 Mac。
-- **安装**：打开 dmg，把 VisionMPV.app 拖到“应用程序”，再从“应用程序”里打开。第一次打开时 macOS 会确认是否打开从网上下载的 App，点“打开”即可。dmg 里的“先读我.txt”写了快捷键、设置和日志的位置。
-- **能用的**：海报墙（本地片库、多台 Emby / Jellyfin / 飞牛影视合库）、蓝光原盘 ISO / BDMV 与 BD-J 菜单、DVD、内封 / 外挂 / 在线字幕、全景声 / DTS:X 扬声器渲染与多声道虚拟声卡、HDR 与杜比视界（视界原生或 CB1 引擎，支持 Profile 7 增强层合成）、多语言与视界中心、刷新率跟随影片、手机遥控、电视直播。
-- **暂不支持**：杜比视界电视直通、RTX HDR、ASIO、TrueHD / DTS-HD 源码直通。外接电视和显示器上的刷新率切换与 HDR 还没有实测，欢迎反馈。
-- **快捷键**：Windows 上用 Ctrl 的键在 Mac 上多数改成 ⌘（如 ⌘O 打开文件）；W、T、K、F 等单键与 Windows 相同。
-
-下载后可在“终端”核对文件，结果应与发布页写明的 SHA-256 一致：
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.8_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.10_macOS_arm64.dmg
 ```
 
-## 常用按键
+杜比视界直出、全景声、原盘菜单等功能要看硬件、系统和片源；播放时按 **I** 能看到实际的输出方式。
+
+## 常用按键（电脑版）
 
 | 按键 | 功能 | 按键 | 功能 |
 | --- | --- | --- | --- |
 | W | 海报墙 | T | 电视直播 |
 | O | 打开文件 | H | 近期播放 |
 | A | 选音轨 | J | 选字幕 |
-| I | 信息面板 | K | 视界设置 |
-| F | 全屏／窗口 | F3 | 搜索 |
+| I | 信息面板 | K | 设置 |
+| F | 全屏 / 窗口 | Ctrl+K（Mac 为 ⌘K） | 在设置里搜索 |
 
-以上是默认键位，可在应用内按需调整。
+按键都能在设置里改。更多用法见 [使用指南](https://mpv.xiuzhentang.com/guide) 和 [详细功能介绍](docs/功能介绍.md)。
 
-## 源码与反馈
+## 反馈
 
-源码计划后续上传；目前仓库用于发布应用介绍和安装包。反馈问题时，建议附上版本、片源类型、显卡与显示设备信息，以及应用「工具与诊断」导出的相关日志。请先检查日志是否包含需要隐藏的个人信息。
-
+源码计划后续上传，目前仓库用于发布应用介绍和安装包。遇到问题可以在应用里用「反馈与诊断」导出日志，附上版本、片源类型、显卡和显示设备一起反馈；发出前请先看看日志里有没有要隐藏的个人信息。
