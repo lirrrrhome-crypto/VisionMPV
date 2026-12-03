@@ -2,7 +2,7 @@
 
 为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 便携版。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
 
-> 当前发布版本：**v1.38.10**（Windows、macOS、Android、iOS、Android TV；Linux 便携版沿用 v1.38.7）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.38.11**（Windows、macOS、Android、iOS、Android TV；Linux 便携版沿用 v1.38.7）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 主要功能
 
@@ -31,8 +31,8 @@
 
 | 平台 | 文件 | 发布页 | 说明 |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.10.exe` | [v1.38.10](../../releases/latest) | 安装程序 |
-| Windows 10 / 11 x64 | `VisionMPV_v1.38.10.zip` | [v1.38.10](../../releases/latest) | 便携压缩包，解压即用 |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.11.exe` | [v1.38.10](../../releases/latest) | 安装程序 |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.11.zip` | [v1.38.10](../../releases/latest) | 便携压缩包，解压即用 |
 | macOS（Apple 芯片） | `VisionMPV_v1.38.10_macOS_arm64.dmg` | [v1.38.10](../../releases/latest) | 已通过苹果公证 |
 | Android 手机 / 平板 | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | 未签名，需自签 / TrollStore / SideStore |
@@ -52,7 +52,7 @@
 文件的 SHA-256 写在各发布页的 `.sha256` 文件里。Windows 用 PowerShell，Mac 用“终端”：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.38.10.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.11.exe -Algorithm SHA256
 ```
 
 ```bash
