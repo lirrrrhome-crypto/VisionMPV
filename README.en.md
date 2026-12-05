@@ -35,8 +35,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 
 | Platform | File | Release page | Notes |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.13.exe` | [v1.38.10](../../releases/latest) | Installer |
-| Windows 10 / 11 x64 | `VisionMPV_v1.38.13.zip` | [v1.38.10](../../releases/latest) | Portable zip, unzip and run |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.13.exe` | [v1.38.13](../../releases/latest) | Installer |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.13.zip` | [v1.38.13](../../releases/latest) | Portable zip, unzip and run |
 | macOS (Apple silicon) | `VisionMPV_v1.38.10_macOS_arm64.dmg` | [v1.38.10](../../releases/latest) | Notarized by Apple |
 | Android phones / tablets | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | Unsigned; sign it yourself or use TrollStore / SideStore |

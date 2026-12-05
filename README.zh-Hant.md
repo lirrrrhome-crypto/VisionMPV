@@ -33,8 +33,8 @@
 
 | 平台 | 檔案 | 發布頁 | 說明 |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.13.exe` | [v1.38.10](../../releases/latest) | 安裝程式 |
-| Windows 10 / 11 x64 | `VisionMPV_v1.38.13.zip` | [v1.38.10](../../releases/latest) | 可攜壓縮檔，解壓即用 |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.13.exe` | [v1.38.13](../../releases/latest) | 安裝程式 |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.13.zip` | [v1.38.13](../../releases/latest) | 可攜壓縮檔，解壓即用 |
 | macOS（Apple 晶片） | `VisionMPV_v1.38.10_macOS_arm64.dmg` | [v1.38.10](../../releases/latest) | 已通過 Apple 公證 |
 | Android 手機 / 平板 | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | 未簽名，需自簽 / TrollStore / SideStore |
