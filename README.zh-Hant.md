@@ -52,7 +52,7 @@
 
 ### 核對檔案
 
-檔案的 SHA-256 寫在各發布頁的 `.sha256` 檔案裡。Windows 用 PowerShell，Mac 用「終端機」：
+每個檔案的 SHA-256 顯示在發布頁 Assets 裡檔名旁邊，下載後算一下對得上就行。Windows 用 PowerShell，Mac 用「終端機」：
 
 ```powershell
 Get-FileHash .\VisionMPV_Setup_v1.38.14.exe -Algorithm SHA256

@@ -62,7 +62,7 @@ They work as standalone players, or connect to VisionMPV on your PC to browse th
 
 ### Verifying files
 
-Each release page has a `.sha256` file with the files' SHA-256 checksums. Use PowerShell on Windows and Terminal on Mac:
+Each file's SHA-256 is shown next to its name under Assets on the release page; check that it matches after downloading. Use PowerShell on Windows and Terminal on Mac:
 
 ```powershell
 Get-FileHash .\VisionMPV_Setup_v1.38.14.exe -Algorithm SHA256
