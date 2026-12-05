@@ -2,9 +2,9 @@
 
 **Language**: [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · English
 
-A media player made for TVs, projectors and home theaters, on computers, phones, tablets and TVs alike: **Windows, macOS (Apple silicon), Android phones / tablets, iOS and Android TV**, plus a portable Linux build. Built on mpv, it focuses on Dolby Vision, HDR, Blu-ray discs and Dolby Atmos; your library becomes a poster wall you can drive with a remote, keyboard and mouse, or your phone. Free to use.
+A media player made for TVs, projectors and home theaters, on computers, phones, tablets and TVs alike: **Windows, macOS (Apple silicon), Android phones / tablets, iOS and Android TV**, plus a Linux test build (AppImage). Built on mpv, it focuses on Dolby Vision, HDR, Blu-ray discs and Dolby Atmos; your library becomes a poster wall you can drive with a remote, keyboard and mouse, or your phone. Free to use.
 
-> Current release: **v1.38.14** (Windows, macOS, Android, Android TV, Apple TV; iOS stays on v1.38.13 and the portable Linux build on v1.38.7). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
+> Current release: **v1.38.14** (Windows, macOS, Android, Android TV, Apple TV, Linux test build; iOS stays on v1.38.13). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
 
@@ -42,7 +42,7 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | Big-screen TV app with a native 4K interface |
 | Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.38.14-b13-unsigned.ipa` | [v1.38.14](../../releases/tag/v1.38.14) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | [v1.38.7](../../releases/tag/v1.38.7) | Portable build (Ubuntu 24.04 and compatible distributions) |
+| Linux x86_64 | `VisionMPV_v1.38.14_Linux_x86_64.AppImage` | [v1.38.14](../../releases/tag/v1.38.14) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
 Installed Windows and Mac versions tell you about updates and can upgrade in one click inside the app.
 
