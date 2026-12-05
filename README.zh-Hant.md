@@ -35,7 +35,7 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.14.exe` | [v1.38.14](../../releases/latest) | 安裝程式 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.14.zip` | [v1.38.14](../../releases/latest) | 可攜壓縮檔，解壓即用 |
-| macOS（Apple 晶片） | `VisionMPV_v1.38.13_macOS_arm64.dmg` | [v1.38.13](../../releases/latest) | 已通過 Apple 公證 |
+| macOS（Apple 晶片） | `VisionMPV_v1.38.14_macOS_arm64.dmg` | [v1.38.14](../../releases/latest) | 已通過 Apple 公證 |
 | Android 手機 / 平板 | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | 未簽名，需自簽 / TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.10.apk` | [tv-v1.38.10](../../releases/tag/tv-v1.38.10) | 電視大螢幕版，原生 4K 介面 |
@@ -58,7 +58,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.14.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.13_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.14_macOS_arm64.dmg
 ```
 
 杜比視界直出、全景聲、原盤選單等功能要看硬體、系統和片源；播放時按 **I** 能看到實際的輸出方式。
