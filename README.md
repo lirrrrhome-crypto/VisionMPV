@@ -2,9 +2,9 @@
 
 **语言**：简体中文 · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
-为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 便携版。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
+为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 测试版（AppImage）。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
 
-> 当前发布版本：**v1.38.14**（Windows、macOS、Android、Android TV、Apple TV；iOS 沿用 v1.38.13，Linux 便携版沿用 v1.38.7）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.38.14**（Windows、macOS、Android、Android TV、Apple TV、Linux 测试版；iOS 沿用 v1.38.13）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 主要功能
 
@@ -40,7 +40,7 @@
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | 未签名，需自签 / TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | 电视大屏版，原生 4K 界面 |
 | Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.38.14-b13-unsigned.ipa` | [v1.38.14](../../releases/tag/v1.38.14) | 未签名，需自签 / TrollStore / SideStore |
-| Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | [v1.38.7](../../releases/tag/v1.38.7) | 便携版（Ubuntu 24.04 及兼容发行版） |
+| Linux x86_64 | `VisionMPV_v1.38.14_Linux_x86_64.AppImage` | [v1.38.14](../../releases/tag/v1.38.14) | 测试版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真实桌面验证 |
 
 已安装的 Windows 和 Mac 版会提示更新，可以在应用里一键升级。
 
