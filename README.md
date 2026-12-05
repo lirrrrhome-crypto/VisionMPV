@@ -1,5 +1,7 @@
 # 视界 MPV（VisionMPV）· 全平台杜比视界播放器
 
+**语言**：简体中文 · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
+
 为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 便携版。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
 
 > 当前发布版本：**v1.38.12**（Windows、macOS、Android、iOS、Android TV；Linux 便携版沿用 v1.38.7）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
