@@ -4,7 +4,7 @@
 
 為電視、投影和家庭劇院做的影音播放器，電腦、手機、平板、電視都能用：**Windows、macOS（Apple 晶片）、Android 手機 / 平板、iOS、Android TV**，另有 Linux 可攜版。基於 mpv，主打杜比視界、HDR、藍光原盤和全景聲；片庫做成海報牆，遙控器、鍵鼠和手機都能操作。免費使用。
 
-> 目前發布版本：**v1.38.14**（Windows、macOS、Android、iOS、Android TV；Linux 可攜版沿用 v1.38.7）。本儲存庫只發布應用介紹和安裝檔，原始碼計劃後續整理上傳。暫未附開源授權條款，軟體及素材的使用權限以作者後續說明為準。
+> 目前發布版本：**v1.38.14**（Windows、macOS、Android、Android TV、Apple TV；iOS 沿用 v1.38.13，Linux 可攜版沿用 v1.38.7）。本儲存庫只發布應用介紹和安裝檔，原始碼計劃後續整理上傳。暫未附開源授權條款，軟體及素材的使用權限以作者後續說明為準。
 
 ## 主要功能
 
@@ -36,9 +36,10 @@
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.14.exe` | [v1.38.14](../../releases/latest) | 安裝程式 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.14.zip` | [v1.38.14](../../releases/latest) | 可攜壓縮檔，解壓即用 |
 | macOS（Apple 晶片） | `VisionMPV_v1.38.14_macOS_arm64.dmg` | [v1.38.14](../../releases/latest) | 已通過 Apple 公證 |
-| Android 手機 / 平板 | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | 未簽名，需自簽 / TrollStore / SideStore |
-| Android TV | `VisionMPV-AndroidTV-v1.38.10.apk` | [tv-v1.38.10](../../releases/tag/tv-v1.38.10) | 電視大螢幕版，原生 4K 介面 |
+| Android 手機 / 平板 | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | 未簽名，需自簽 / TrollStore / SideStore |
+| Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | 電視大螢幕版，原生 4K 介面 |
+| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.38.14-b13-unsigned.ipa` | [v1.38.14](../../releases/tag/v1.38.14) | 未簽名，需自簽 / TrollStore / SideStore |
 | Linux x86_64 | `VisionMPV-Linux-x86_64-v1.38.7.tar.gz` | [v1.38.7](../../releases/tag/v1.38.7) | 可攜版（Ubuntu 24.04 及相容發行版） |
 
 已安裝的 Windows 和 Mac 版會提示更新，可以在應用裡一鍵升級。
