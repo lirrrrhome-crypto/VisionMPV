@@ -4,7 +4,7 @@
 
 A media player made for TVs, projectors and home theaters, on computers, phones, tablets and TVs alike: **Windows, macOS (Apple silicon), Android phones / tablets, iOS and Android TV**, plus a portable Linux build. Built on mpv, it focuses on Dolby Vision, HDR, Blu-ray discs and Dolby Atmos; your library becomes a poster wall you can drive with a remote, keyboard and mouse, or your phone. Free to use.
 
-> Current release: **v1.38.12** (Windows, macOS, Android, iOS, Android TV; the portable Linux build stays on v1.38.7). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
+> Current release: **v1.38.13** (Windows, macOS, Android, iOS, Android TV; the portable Linux build stays on v1.38.7). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
 
@@ -35,8 +35,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 
 | Platform | File | Release page | Notes |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.12.exe` | [v1.38.10](../../releases/latest) | Installer |
-| Windows 10 / 11 x64 | `VisionMPV_v1.38.12.zip` | [v1.38.10](../../releases/latest) | Portable zip, unzip and run |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.13.exe` | [v1.38.10](../../releases/latest) | Installer |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.13.zip` | [v1.38.10](../../releases/latest) | Portable zip, unzip and run |
 | macOS (Apple silicon) | `VisionMPV_v1.38.10_macOS_arm64.dmg` | [v1.38.10](../../releases/latest) | Notarized by Apple |
 | Android phones / tablets | `VisionMPV-Android-v1.38.10.apk` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | arm64-v8a + armeabi-v7a |
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.10-unsigned.ipa` | [mobile-v1.38.10](../../releases/tag/mobile-v1.38.10) | Unsigned; sign it yourself or use TrollStore / SideStore |
@@ -64,7 +64,7 @@ They work as standalone players, or connect to VisionMPV on your PC to browse th
 Each release page has a `.sha256` file with the files' SHA-256 checksums. Use PowerShell on Windows and Terminal on Mac:
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.38.12.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.13.exe -Algorithm SHA256
 ```
 
 ```bash
