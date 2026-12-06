@@ -2,7 +2,7 @@
 
 **Language**: [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · English
 
-A media player made for TVs, projectors and home theaters, on computers, phones, tablets and TVs alike: **Windows, macOS (Apple silicon), Android phones / tablets, iOS and Android TV**, plus a Linux test build (AppImage). Built on mpv, it focuses on Dolby Vision, HDR, Blu-ray discs and Dolby Atmos; your library becomes a poster wall you can drive with a remote, keyboard and mouse, or your phone. Free to use.
+A media player made for TVs, projectors and home theaters, on computers, phones, tablets and TVs alike: **Windows, macOS (Apple silicon / Intel), Android phones / tablets, iOS and Android TV**, plus a Linux test build (AppImage). Built on mpv, it focuses on Dolby Vision, HDR, Blu-ray discs and Dolby Atmos; your library becomes a poster wall you can drive with a remote, keyboard and mouse, or your phone. Free to use.
 
 > Current release: **v1.38.15** (Windows, macOS, Android, Android TV, Apple TV, Linux test build; iOS stays on v1.38.13). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
@@ -101,7 +101,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.15.exe` | [v1.38.15](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.15.zip` | [v1.38.15](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.38.14_macOS_arm64.dmg` | [v1.38.14](../../releases/latest) | Notarized by Apple |
+| macOS (Apple silicon) | `VisionMPV_v1.38.15_macOS_arm64.dmg` | [v1.38.15](../../releases/latest) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.38.15_macOS_x86_64.dmg` | [v1.38.15](../../releases/latest) | Notarized by Apple |
 | Android phones / tablets | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | Big-screen TV app with a native 4K interface |
@@ -116,9 +117,9 @@ Installed Windows and Mac versions tell you about updates and can upgrade in one
 
 Settings for the installer version and the portable version are kept separate. Dolby Vision to the TV, RTX HDR, ASIO and madVR are Windows-only.
 
-#### macOS (Apple silicon)
+#### macOS
 
-Requires an M-series chip and macOS 26 or later; Intel Macs are not supported. Open the dmg and drag VisionMPV.app into Applications, then open it. Dolby Vision to the TV, RTX HDR, ASIO and TrueHD / DTS-HD bitstream passthrough aren't supported yet. Most Ctrl shortcuts become ⌘ (for example ⌘O to open a file); single keys such as W, T, K and F work the same as on Windows.
+Requires macOS 14 or later; there is one installer for Apple silicon (M-series) Macs and one for Intel Macs. The Intel version doesn't include Atmos rendering (Omniphony) or the multichannel virtual sound card yet. Open the dmg and drag VisionMPV.app into Applications, then open it. Dolby Vision to the TV, RTX HDR, ASIO and TrueHD / DTS-HD bitstream passthrough aren't supported yet. Most Ctrl shortcuts become ⌘ (for example ⌘O to open a file); single keys such as W, T, K and F work the same as on Windows.
 
 #### Android / iOS / Android TV
 
@@ -133,7 +134,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.15.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.14_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.15_macOS_arm64.dmg
 ```
 
 Whether features such as Dolby Vision to the TV, Atmos and disc menus work depends on your hardware, system and source; press **I** during playback to see the actual output.
