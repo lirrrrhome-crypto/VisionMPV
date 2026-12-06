@@ -106,7 +106,7 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | Big-screen TV app with a native 4K interface |
 | Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.38.14-b13-unsigned.ipa` | [v1.38.14](../../releases/tag/v1.38.14) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| Linux x86_64 | `VisionMPV_v1.38.14_Linux_x86_64.AppImage` | [v1.38.14](../../releases/tag/v1.38.14) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
+| Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
 Installed Windows and Mac versions tell you about updates and can upgrade in one click inside the app.
 
