@@ -2,7 +2,7 @@
 
 **语言**：简体中文 · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
-为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 测试版（AppImage）。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
+为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片 / Intel）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 测试版（AppImage）。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
 
 > 当前发布版本：**v1.38.15**（Windows、macOS、Android、Android TV、Apple TV、Linux 测试版；iOS 沿用 v1.38.13）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 >
@@ -99,7 +99,8 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.15.exe` | [v1.38.15](../../releases/latest) | 安装程序 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.15.zip` | [v1.38.15](../../releases/latest) | 便携压缩包，解压即用 |
-| macOS（Apple 芯片） | `VisionMPV_v1.38.14_macOS_arm64.dmg` | [v1.38.14](../../releases/latest) | 已通过苹果公证 |
+| macOS（Apple 芯片） | `VisionMPV_v1.38.15_macOS_arm64.dmg` | [v1.38.15](../../releases/latest) | 已通过苹果公证 |
+| macOS（Intel 芯片） | `VisionMPV_v1.38.15_macOS_x86_64.dmg` | [v1.38.15](../../releases/latest) | 已通过苹果公证 |
 | Android 手机 / 平板 | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | 未签名，需自签 / TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | 电视大屏版，原生 4K 界面 |
@@ -111,7 +112,7 @@
 ### 各平台说明
 
 - **Windows**：安装版和便携版的设置互不影响。杜比视界电视直出、RTX HDR、ASIO、madVR 只在 Windows 上有。
-- **macOS**：需要 M 系列芯片和 macOS 26 或更新版本，不支持 Intel 芯片的 Mac。打开 dmg，把 VisionMPV.app 拖到“应用程序”再打开。暂不支持杜比视界电视直出、RTX HDR、ASIO 和 TrueHD / DTS-HD 源码直通。快捷键里的 Ctrl 多数换成 ⌘（如 ⌘O 打开文件），W、T、K、F 等单键和 Windows 一样。
+- **macOS**：需要 macOS 14 或更新版本；Apple 芯片（M 系列）和 Intel 芯片的 Mac 各有一个安装包，Intel 版暂不含全景声渲染（Omniphony）和多声道虚拟声卡。打开 dmg，把 VisionMPV.app 拖到“应用程序”再打开。暂不支持杜比视界电视直出、RTX HDR、ASIO 和 TrueHD / DTS-HD 源码直通。快捷键里的 Ctrl 多数换成 ⌘（如 ⌘O 打开文件），W、T、K、F 等单键和 Windows 一样。
 - **Android / iOS / Android TV**：可以单独当播放器用，也可以连上电脑上的视界 MPV，直接看电脑上的海报墙片库。
 
 ### 核对文件
@@ -123,7 +124,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.15.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.14_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.15_macOS_arm64.dmg
 ```
 
 杜比视界直出、全景声、原盘菜单等功能要看硬件、系统和片源；播放时按 **I** 能看到实际的输出方式。
