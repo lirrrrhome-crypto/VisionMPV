@@ -33,7 +33,7 @@ A media player made for TVs, projectors and home theaters, on computers, phones,
 
 ### Dolby Vision and HDR
 
-- **Dolby Vision**: Profiles 5, 7 and 8, with full dual-layer FEL composition. On Windows with an NVIDIA, AMD or Intel graphics card connected to a Dolby Vision TV, Dolby Vision can be sent to the TV, which switches to Dolby mode.
+- **Dolby Vision**: Profiles 5, 7 and 8, with full dual-layer FEL composition. On Windows with an NVIDIA, AMD or Intel graphics card (AMD and Intel are experimental) connected to a Dolby Vision TV, Dolby Vision can be sent to the TV, which switches to Dolby mode.
 - Otherwise it is mapped to HDR10 or SDR to suit your screen, never a black screen; the optional CB1 mapping supports L2 / L8 trims and L5-based black-bar cropping.
 - HDR10, HDR10+ and HLG all play; SDR can be turned into HDR with RTX HDR (Windows · RTX cards) or CB1.
 - Refresh rate (23.976 / 24 / 50 / 59.94 / 60 Hz) and resolution follow the source, falling back to an integer multiple when the display can't do it, and remembering that.
