@@ -8,7 +8,7 @@ A media player made for TVs, projectors and home theaters, on computers, phones,
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
 >
-> **Beta QQ group: 1134179548** ([join](https://qm.qq.com/q/QIf2d5pU4Y)) — new features land there first; report problems right in the group. See [Community](#community).
+> **Beta QQ group: 1134179548** ([join](https://qm.qq.com/q/QIf2d5pU4Y)) — new features land there first; report problems right in the group. See [Beta group](#beta-group).
 
 ## Main features
 
@@ -150,16 +150,12 @@ Whether features such as Dolby Vision to the TV, Atmos and disc menus work depen
 
 All keys can be changed in settings. See [Features](docs/功能介绍.en.md) for what each platform offers, and the [user guide](https://mpv.xiuzhentang.com/guide?lang=en) for how to use them.
 
-## Community
+## Beta group
 
-Join our QQ groups to chat, suggest features and report problems. Stable releases are announced in groups ① and ②; **the beta group gets updates more often** — join it to try new features first.
+Want to try new features first and talk to the developer directly? Join the beta QQ group. It gets frequent updates and new versions land there first; you can report problems or make suggestions right in the group.
 
-| Group | Number | Join |
-| --- | --- | --- |
-| **VisionMPV beta group** (beta · frequent updates) | **1134179548** | [Join](https://qm.qq.com/q/QIf2d5pU4Y) |
-| mpv player tech group ① (stable) | 1097053691 | [Join](https://qm.qq.com/q/CnzyTeDAoo) |
-| mpv player tech group ② (stable) | 1104144778 | [Join](https://qm.qq.com/q/KDxk01ukwe) |
+**VisionMPV beta group: 1134179548** ([join](https://qm.qq.com/q/QIf2d5pU4Y))
 
 ## Feedback
 
-The source code is planned to be uploaded later; for now this repository publishes the app's introduction and installers. If something goes wrong, use the [feedback page](https://mpv.xiuzhentang.com/feedback.html) on the website or just say so in a group; export logs in the app under “Feedback & Diagnostics” and send them along with the version, kind of source, graphics card and display device so the problem is easier to track down. Before sending, check the logs for any personal information you'd rather hide.
+The source code is planned to be uploaded later; for now this repository publishes the app's introduction and installers. If something goes wrong, use the [feedback page](https://mpv.xiuzhentang.com/feedback.html) on the website or just say so in the beta group; export logs in the app under “Feedback & Diagnostics” and send them along with the version, kind of source, graphics card and display device so the problem is easier to track down. Before sending, check the logs for any personal information you'd rather hide.
