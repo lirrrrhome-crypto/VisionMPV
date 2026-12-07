@@ -101,8 +101,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.16.exe` | [v1.38.16](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.16.zip` | [v1.38.16](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.38.15_macOS_arm64.dmg` | [v1.38.15](../../releases/latest) | Notarized by Apple |
-| macOS (Intel) | `VisionMPV_v1.38.15_macOS_x86_64.dmg` | [v1.38.15](../../releases/latest) | Notarized by Apple |
+| macOS (Apple silicon) | `VisionMPV_v1.38.16_macOS_arm64.dmg` | [v1.38.16](../../releases/latest) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.38.16_macOS_x86_64.dmg` | [v1.38.16](../../releases/latest) | Notarized by Apple |
 | Android phones / tablets | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | Big-screen TV app with a native 4K interface |
@@ -134,7 +134,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.16.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.15_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.16_macOS_arm64.dmg
 ```
 
 Whether features such as Dolby Vision to the TV, Atmos and disc menus work depends on your hardware, system and source; press **I** during playback to see the actual output.
