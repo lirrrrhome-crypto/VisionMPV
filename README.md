@@ -4,7 +4,7 @@
 
 为电视、投影和家庭影院做的影音播放器，电脑、手机、平板、电视都能用：**Windows、macOS（Apple 芯片 / Intel）、Android 手机 / 平板、iOS、Android TV**，另有 Linux 测试版（AppImage）。基于 mpv，主打杜比视界、HDR、蓝光原盘和全景声；片库做成海报墙，遥控器、键鼠和手机都能操作。免费使用。
 
-> 当前发布版本：**v1.38.17**（Windows、macOS、Android、Android TV、Apple TV、Linux 测试版；iOS 沿用 v1.38.13）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.38.18**（Windows、macOS、Android、Android TV、Apple TV、Linux 测试版；iOS 沿用 v1.38.13）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 >
 > **内测 QQ 群：1134179548**（[点击入群](https://qm.qq.com/q/QIf2d5pU4Y)）——新功能先在内测群试，有问题直接在群里说。详见 [内测群](#内测群)。
 
@@ -97,8 +97,8 @@
 
 | 平台 | 文件 | 发布页 | 说明 |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.17.exe` | [v1.38.17](../../releases/latest) | 安装程序 |
-| Windows 10 / 11 x64 | `VisionMPV_v1.38.17.zip` | [v1.38.17](../../releases/latest) | 便携压缩包，解压即用 |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.18.exe` | [v1.38.18](../../releases/latest) | 安装程序 |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.18.zip` | [v1.38.18](../../releases/latest) | 便携压缩包，解压即用 |
 | macOS（Apple 芯片） | `VisionMPV_v1.38.17_macOS_arm64.dmg` | [v1.38.17](../../releases/latest) | 已通过苹果公证 |
 | macOS（Intel 芯片） | `VisionMPV_v1.38.17_macOS_x86_64.dmg` | [v1.38.17](../../releases/latest) | 已通过苹果公证 |
 | Android 手机 / 平板 | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
@@ -120,7 +120,7 @@
 每个文件的 SHA-256 显示在发布页 Assets 里文件名旁边，下载后算一下对得上就行。Windows 用 PowerShell，Mac 用“终端”：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.38.17.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.18.exe -Algorithm SHA256
 ```
 
 ```bash
