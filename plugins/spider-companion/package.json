@@ -1,0 +1,25 @@
+{
+  "name": "vision-spider-companion",
+  "version": "1.0.0",
+  "description": "Open-source standalone 3-in-1 (.js / .py / pure-DEX .jar) TVBox T4 Bridge companion for VisionMPV",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "vision-spider-companion": "./gateway/src/index.mjs"
+  },
+  "scripts": {
+    "start": "node ./gateway/src/index.mjs",
+    "build:jvm": "bash ./scripts/build.sh",
+    "test": "node --test ./test/companion.test.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "crypto-js": "^4.2.0",
+    "iconv-lite": "^0.7.3",
+    "qrcode": "^1.5.4"
+  }
+}

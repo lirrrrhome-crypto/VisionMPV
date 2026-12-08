@@ -1,0 +1,20 @@
+services:
+  vision-spider-companion:
+    build: .
+    container_name: vision-spider-companion
+    restart: unless-stopped
+    ports:
+      - "17900:17900"
+    environment:
+      VISION_COMPANION_PORT: "17900"
+      VISION_COMPANION_LAN_SHARE: "1"
+      # Set a strong fixed token for NAS/LAN clients (iOS / Apple TV / Xbox / PC).
+      # Leave unset to auto-generate a 48-hex random token stored in /app/data/companion.json.
+      # VISION_COMPANION_TOKEN: "replace-with-random-hex-token"
+    volumes:
+      - ./data:/app/data
+      - ./cache:/app/cache
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

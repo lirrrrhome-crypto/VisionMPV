@@ -1,0 +1,14 @@
+node_modules/
+data/
+cache/
+dist/
+logs/
+.env
+*.log
+jvm-worker/build/
+jvm-worker/.gradle/
+python-worker/.venv/
+python-worker/__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vision Spider Bridge</string>
+    <string name="notification_channel_name">扩展源桥接服务</string>
+    <string name="notification_channel_desc">保持本地与局域网 Vision T4 Bridge 服务在后台运行</string>
+    <string name="notification_running_local">仅本机运行：%1$s</string>
+    <string name="notification_running_lan">局域网共享中：%1$s</string>
+
+    <string name="section_connection">连接信息与局域网共享</string>
+    <string name="section_import">导入 TVBox 配置</string>
+    <string name="section_sites">已托管站点（%1$d）</string>
+
+    <string name="label_local_url">本机 T4 订阅地址</string>
+    <string name="label_lan_url">局域网 T4 订阅地址</string>
+    <string name="label_token">访问令牌（X-Vision-Bridge-Token）</string>
+    <string name="label_lan_toggle">允许同局域网设备访问（iOS / Apple TV / Xbox / PC）</string>
+
+    <string name="value_lan_disabled">未开启局域网共享</string>
+    <string name="value_lan_no_ip">未检测到局域网 IPv4</string>
+
+    <string name="action_start_service">启动服务</string>
+    <string name="action_stop_service">停止服务</string>
+    <string name="action_copy_url">复制订阅地址</string>
+    <string name="action_copy_token">复制令牌</string>
+    <string name="action_rotate_token">重置令牌</string>
+    <string name="action_import">解析导入</string>
+    <string name="action_paste_clipboard">粘贴剪贴板</string>
+    <string name="action_test">测活</string>
+    <string name="action_remove">移除</string>
+
+    <string name="hint_security">第三方爬虫为外部不可信代码，请仅导入信任的订阅；默认仅本机回环可访问。</string>
+    <string name="hint_import_input">输入 TVBox 订阅链接（支持 AES / Base64 / JSON5）或直接粘贴 JSON 正文</string>
+    <string name="qr_desc">VisionMPV 局域网配对二维码</string>
+    <string name="qr_caption">VisionMPV 扫码导入（本机）</string>
+    <string name="qr_caption_lan">扫码配对：%1$s</string>
+
+    <string name="empty_sites">尚未导入站点</string>
+    <string name="status_ready">可用</string>
+    <string name="status_incompatible">不可用</string>
+    <string name="status_testing">测试中…</string>
+    <string name="status_importing">正在拉取并解析订阅…</string>
+    <string name="status_test_ok">正常（%1$d 分类，%2$d ms）</string>
+    <string name="status_test_fail">失败：%1$s</string>
+
+    <string name="msg_multirepo">检测到多仓清单（共 %1$d 个子仓），请复制单个子仓链接导入。</string>
+    <string name="msg_import_done">导入完成：共 %1$d 条，可用 %2$d 条，不可用 %3$d 条。</string>
+    <string name="err_empty_import">请先输入订阅链接或粘贴 JSON 配置</string>
+    <string name="err_import_failed">导入失败：%1$s</string>
+
+    <string name="toast_copied">已复制 %1$s</string>
+    <string name="toast_token_rotated">访问令牌已重置</string>
+    <string name="toast_clipboard_empty">剪贴板为空</string>
+</resources>

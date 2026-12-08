@@ -1,0 +1,78 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.visionmpv.companion'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Apache-2.0: Dalvik classes.dex -> JVM .class/.jar converter
+    implementation 'de.femtopedia.dex2jar:dex-translator:2.4.28'
+
+    // Apache-2.0 / MIT / Public Domain: Clean-room CatVod SDK runtime dependencies
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+    implementation 'org.jsoup:jsoup:1.18.3'
+    implementation 'org.json:json:20240303'
+    implementation 'org.xerial:sqlite-jdbc:3.47.1.0'
+}
+
+application {
+    mainClass = 'com.visionmpv.companion.Main'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+// Assemble a self-contained runnable uber-jar (all Apache-2.0/MIT/PD deps bundled, zero external classpath fuss)
+tasks.register('fatJar', Jar) {
+    group = 'build'
+    description = 'Build standalone vision-jvm-worker.jar with all dependencies bundled'
+    archiveFileName = 'vision-jvm-worker.jar'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    manifest {
+        attributes 'Main-Class': 'com.visionmpv.companion.Main'
+    }
+    from sourceSets.main.output
+    dependsOn configurations.runtimeClasspath
+    from {
+        configurations.runtimeClasspath.findAll { it.name.endsWith('.jar') }.collect { zipTree(it) }
+    }
+    exclude 'META-INF/*.RSA', 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/LICENSE*', 'META-INF/NOTICE*'
+}
+
+// Also assemble a complete compileOnly SDK jar for compiling Java test fixtures or third-party pure-DEX spiders
+tasks.register('sdkJar', Jar) {
+    group = 'build'
+    description = 'Build compile-only spider SDK jar (android.* stubs + com.github.catvod.* + org.json/jsoup/gson/okhttp)'
+    archiveFileName = 'vision-catvod-sdk.jar'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from(sourceSets.main.output) {
+        include 'android/**'
+        include 'com/github/catvod/**'
+    }
+    dependsOn configurations.runtimeClasspath
+    from({
+        configurations.runtimeClasspath.findAll { it.name.endsWith('.jar') }.collect { zipTree(it) }
+    }) {
+        include 'org/json/**'
+        include 'org/jsoup/**'
+        include 'com/google/gson/**'
+        include 'okhttp3/**'
+    }
+}

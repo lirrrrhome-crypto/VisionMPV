@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vision Spider Bridge — Android 扩展源桥接</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --ok: #15803d;
+      --warn: #b45309;
+      --err: #b91c1c;
+      --code-bg: #f3f4f6;
+      --radius: 6px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --surface: #171a21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #2a2f3a;
+        --accent: #3b82f6;
+        --accent-hover: #60a5fa;
+        --ok: #4ade80;
+        --warn: #fbbf24;
+        --err: #f87171;
+        --code-bg: #1f242e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 19px; margin: 0; font-weight: 600; }
+    .runtime-line {
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .dot-ok { color: var(--ok); }
+    .dot-warn { color: var(--warn); }
+    section { margin-bottom: 24px; }
+    h2 { font-size: 15px; font-weight: 600; margin: 0 0 10px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .connect-grid {
+      display: grid;
+      grid-template-columns: 1fr 196px;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 640px) {
+      .connect-grid { grid-template-columns: 1fr; }
+    }
+    .kv {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      gap: 8px 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 480px) {
+      .kv { grid-template-columns: 1fr; }
+    }
+    .kv label { color: var(--muted); font-size: 13px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: var(--code-bg);
+      padding: 4px 8px;
+      border-radius: 4px;
+      word-break: break-all;
+      display: inline-block;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    button {
+      font: inherit;
+      padding: 6px 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); }
+    button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    button.primary:hover { background: var(--accent-hover); }
+    button.danger { color: var(--err); }
+    button:disabled { opacity: 0.55; cursor: not-allowed; }
+    .qr-box { text-align: center; }
+    .qr-box img {
+      width: 176px;
+      height: 176px;
+      background: #ffffff;
+      padding: 6px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      display: block;
+      margin: 0 auto 6px;
+    }
+    .hint { font-size: 12.5px; color: var(--muted); margin: 6px 0 0; }
+    .import-row { display: flex; gap: 8px; margin-bottom: 10px; }
+    input[type="text"], textarea {
+      width: 100%;
+      font: inherit;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      color: var(--text);
+    }
+    textarea { min-height: 72px; resize: vertical; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; }
+    .msg { margin-top: 10px; font-size: 13px; }
+    .msg.ok { color: var(--ok); }
+    .msg.err { color: var(--err); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); }
+    .status-warn { color: var(--warn); font-size: 12px; display: block; margin-top: 3px; }
+    .status-ok { color: var(--ok); font-size: 12px; }
+    .status-err { color: var(--err); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Vision Spider Bridge (Android)</h1>
+      <div class="runtime-line" id="runtimeLine">正在加载运行状态…</div>
+    </header>
+
+    <section>
+      <h2>连接信息与局域网共享</h2>
+      <div class="panel connect-grid">
+        <div>
+          <div class="kv">
+            <label>本机 T4 订阅</label>
+            <code id="localConfigUrl">—</code>
+            <label>局域网 T4 订阅</label>
+            <code id="lanConfigUrl">—</code>
+            <label>访问令牌</label>
+            <code id="bridgeToken">—</code>
+          </div>
+          <div class="controls">
+            <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+              <input type="checkbox" id="lanToggle">
+              允许同局域网设备访问（iOS / Apple TV / Xbox / PC）
+            </label>
+            <button type="button" id="rotateTokenBtn">重置令牌</button>
+          </div>
+          <p class="hint">第三方爬虫属于外部代码，请仅导入信任的配置；开启局域网共享后须携带访问令牌连接。</p>
+        </div>
+        <div class="qr-box">
+          <img id="qrImg" alt="VisionMPV 局域网配对二维码">
+          <div class="hint">VisionMPV 扫码导入</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>导入 TVBox 配置</h2>
+      <div class="panel">
+        <div class="import-row">
+          <input type="text" id="subUrl" placeholder="输入 TVBox 订阅地址（支持 AES / Base64 加密与 JSON5）">
+          <button type="button" class="primary" id="importUrlBtn">拉取导入</button>
+        </div>
+        <textarea id="subContent" placeholder="或直接粘贴 TVBox JSON 配置正文"></textarea>
+        <div class="controls" style="margin-top:8px;">
+          <button type="button" id="importTextBtn">解析粘贴内容</button>
+        </div>
+        <div class="msg" id="importMsg"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>已托管站点（<span id="siteCount">0</span>）</h2>
+      <div class="panel table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>名称 / Key</th>
+              <th>引擎</th>
+              <th>状态</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="sitesBody">
+            <tr><td colspan="4" class="hint">尚未导入站点</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let token = __VISION_BOOTSTRAP_TOKEN__;
+
+    async function api(path, opts = {}) {
+      const headers = { 'X-Vision-Bridge-Token': token, ...(opts.headers || {}) };
+      if (opts.body && typeof opts.body === 'object') {
+        headers['Content-Type'] = 'application/json';
+        opts.body = JSON.stringify(opts.body);
+      }
+      const r = await fetch(path, { ...opts, headers });
+      const data = await r.json();
+      if (!r.ok || data.ok === false) throw new Error(data.error || `HTTP ${r.status}`);
+      return data.data;
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    async function refresh() {
+      const st = await api('/api/status');
+      if (st.token) token = st.token;
+
+      const rt = st.runtimes || {};
+      const jarOk = rt.jar && rt.jar.available;
+      const pyOk = rt.python && rt.python.available;
+      document.getElementById('runtimeLine').innerHTML =
+        `<span class="${jarOk ? 'dot-ok' : 'dot-warn'}">DEX/JAR ${jarOk ? '就绪' : '未启用'}</span>` +
+        `<span class="dot-ok">QuickJS 就绪</span>` +
+        `<span class="${pyOk ? 'dot-ok' : 'dot-warn'}">Python ${pyOk ? escapeHtml(rt.python.version || '就绪') : '未内置 (Lite)'}</span>`;
+
+      document.getElementById('localConfigUrl').textContent = `${st.localOrigin}/config`;
+      document.getElementById('lanConfigUrl').textContent = st.lanShareEnabled ? `${st.lanOrigin}/config` : '未开启局域网共享';
+      document.getElementById('bridgeToken').textContent = token;
+      document.getElementById('lanToggle').checked = Boolean(st.lanShareEnabled);
+      document.getElementById('qrImg').src = `/api/qr.svg?token=${encodeURIComponent(token)}&_=${Date.now()}`;
+
+      const sites = st.sites || [];
+      document.getElementById('siteCount').textContent = String(sites.length);
+      const tbody = document.getElementById('sitesBody');
+      if (!sites.length) {
+        tbody.innerHTML = '<tr><td colspan="4" class="hint">尚未导入站点</td></tr>';
+        return;
+      }
+      tbody.innerHTML = sites.map((s) => `
+        <tr data-key="${escapeHtml(s.key)}">
+          <td><strong>${escapeHtml(s.name)}</strong><br><span class="tag">${escapeHtml(s.key)}</span></td>
+          <td><span class="tag">${escapeHtml(s.runtime || 'unknown')}</span></td>
+          <td>
+            ${s.compatible !== false ? '<span class="status-ok">可用</span>' : '<span class="status-err">不可用</span>'}
+            ${s.warning ? `<span class="status-warn">${escapeHtml(s.warning)}</span>` : ''}
+            <span class="test-out"></span>
+          </td>
+          <td>
+            <div class="controls">
+              <button type="button" class="test-btn" ${s.compatible === false ? 'disabled' : ''}>测活</button>
+              <button type="button" class="danger del-btn">移除</button>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+
+      tbody.querySelectorAll('.test-btn').forEach((btn) => {
+        btn.addEventListener('click', async (ev) => {
+          const tr = ev.target.closest('tr');
+          const key = tr.dataset.key;
+          const out = tr.querySelector('.test-out');
+          btn.disabled = true;
+          out.textContent = ' 测试中…';
+          try {
+            const r = await api(`/api/sites/${encodeURIComponent(key)}/test`, { method: 'POST' });
+            out.className = r.ok ? 'test-out status-ok' : 'test-out status-err';
+            out.textContent = r.ok ? ` 正常 (${r.categoryCount} 分类, ${r.latencyMs}ms)` : ` 失败: ${r.error}`;
+          } catch (e) {
+            out.className = 'test-out status-err';
+            out.textContent = ` 失败: ${e.message}`;
+          } finally {
+            btn.disabled = false;
+          }
+        });
+      });
+
+      tbody.querySelectorAll('.del-btn').forEach((btn) => {
+        btn.addEventListener('click', async (ev) => {
+          const key = ev.target.closest('tr').dataset.key;
+          await api(`/api/sites/${encodeURIComponent(key)}`, { method: 'DELETE' });
+          await refresh();
+        });
+      });
+    }
+
+    document.getElementById('lanToggle').addEventListener('change', async (ev) => {
+      await api('/api/lan-share', { method: 'POST', body: { enabled: ev.target.checked } });
+      await refresh();
+    });
+
+    document.getElementById('rotateTokenBtn').addEventListener('click', async () => {
+      const r = await api('/api/token/rotate', { method: 'POST' });
+      token = r.token;
+      await refresh();
+    });
+
+    async function doImport(payload) {
+      const msg = document.getElementById('importMsg');
+      msg.className = 'msg';
+      msg.textContent = '正在解析并校验站点…';
+      try {
+        const res = await api('/api/subscriptions/import', { method: 'POST', body: payload });
+        msg.className = 'msg ok';
+        if (res.kind !== 'single') {
+          msg.textContent = `检测到多仓（${(res.repos || []).length} 个子仓），请复制单个子仓地址导入。`;
+        } else {
+          msg.textContent = `导入完成：共 ${res.totalSites} 条，可用 ${res.readyCount} 条，不可用 ${res.incompatibleCount} 条。`;
+        }
+        await refresh();
+      } catch (e) {
+        msg.className = 'msg err';
+        msg.textContent = `导入失败：${e.message}`;
+      }
+    }
+
+    document.getElementById('importUrlBtn').addEventListener('click', () => {
+      const url = document.getElementById('subUrl').value.trim();
+      if (url) doImport({ url });
+    });
+    document.getElementById('importTextBtn').addEventListener('click', () => {
+      const content = document.getElementById('subContent').value.trim();
+      if (content) doImport({ content });
+    });
+
+    refresh().catch((e) => {
+      document.getElementById('runtimeLine').textContent = `初始化失败: ${e.message}`;
+    });
+  </script>
+</body>
+</html>
