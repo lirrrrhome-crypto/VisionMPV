@@ -4,7 +4,7 @@
 
 為電視、投影和家庭劇院做的影音播放器，電腦、手機、平板、電視都能用：**Windows、macOS（Apple 晶片 / Intel）、Android 手機 / 平板、iOS、Android TV**，另有 Linux 測試版（AppImage）。基於 mpv，主打杜比視界、HDR、藍光原盤和全景聲；片庫做成海報牆，遙控器、鍵鼠和手機都能操作。免費使用。
 
-> 目前發布版本：**v1.38.18**（Windows、macOS、Android、Android TV、Apple TV、Linux 測試版；iOS 沿用 v1.38.13）。本儲存庫只發布應用介紹和安裝檔，原始碼計劃後續整理上傳。暫未附開源授權條款，軟體及素材的使用權限以作者後續說明為準。
+> 目前發布版本：**v1.38.20**（Windows、macOS、Android、Android TV、Apple TV、Linux 測試版；iOS 沿用 v1.38.13）。本儲存庫只發布應用介紹和安裝檔，原始碼計劃後續整理上傳。暫未附開源授權條款，軟體及素材的使用權限以作者後續說明為準。
 >
 > **內測 QQ 群：1134179548**（[點擊入群](https://qm.qq.com/q/QIf2d5pU4Y)）——新功能先在內測群試，有問題直接在群裡說。詳見 [內測群](#內測群)。
 
@@ -97,8 +97,8 @@
 
 | 平台 | 檔案 | 發布頁 | 說明 |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.18.exe` | [v1.38.18](../../releases/latest) | 安裝程式 |
-| Windows 10 / 11 x64 | `VisionMPV_v1.38.18.zip` | [v1.38.18](../../releases/latest) | 可攜壓縮檔，解壓即用 |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.20.exe` | [v1.38.20](../../releases/latest) | 安裝程式 |
+| Windows 10 / 11 x64 | `VisionMPV_v1.38.20.zip` | [v1.38.20](../../releases/latest) | 可攜壓縮檔，解壓即用 |
 | macOS（Apple 晶片） | `VisionMPV_v1.38.18_macOS_arm64.dmg` | [v1.38.18](../../releases/latest) | 已通過 Apple 公證 |
 | macOS（Intel 晶片） | `VisionMPV_v1.38.18_macOS_x86_64.dmg` | [v1.38.18](../../releases/latest) | 已通過 Apple 公證 |
 | Android 手機 / 平板 | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
@@ -120,7 +120,7 @@
 每個檔案的 SHA-256 顯示在發布頁 Assets 裡檔名旁邊，下載後算一下對得上就行。Windows 用 PowerShell，Mac 用「終端機」：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.38.18.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.38.20.exe -Algorithm SHA256
 ```
 
 ```bash
