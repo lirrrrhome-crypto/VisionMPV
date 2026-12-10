@@ -99,8 +99,8 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.20.exe` | [v1.38.20](../../releases/latest) | 安裝程式 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.20.zip` | [v1.38.20](../../releases/latest) | 可攜壓縮檔，解壓即用 |
-| macOS（Apple 晶片） | `VisionMPV_v1.38.18_macOS_arm64.dmg` | [v1.38.18](../../releases/latest) | 已通過 Apple 公證 |
-| macOS（Intel 晶片） | `VisionMPV_v1.38.18_macOS_x86_64.dmg` | [v1.38.18](../../releases/latest) | 已通過 Apple 公證 |
+| macOS（Apple 晶片） | `VisionMPV_v1.38.20_macOS_arm64.dmg` | [v1.38.20](../../releases/latest) | 已通過 Apple 公證 |
+| macOS（Intel 晶片） | `VisionMPV_v1.38.20_macOS_x86_64.dmg` | [v1.38.20](../../releases/latest) | 已通過 Apple 公證 |
 | Android 手機 / 平板 | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | 未簽名，需自簽 / TrollStore / SideStore |
 | Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | 電視大螢幕版，原生 4K 介面 |
@@ -124,7 +124,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.20.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.18_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.20_macOS_arm64.dmg
 ```
 
 杜比視界直出、全景聲、原盤選單等功能要看硬體、系統和片源；播放時按 **I** 能看到實際的輸出方式。
