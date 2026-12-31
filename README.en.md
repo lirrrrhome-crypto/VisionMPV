@@ -28,7 +28,7 @@ Dolby Vision · HDR · Dolby Atmos · Poster wall · Cloud drives / NAS / media 
 
 VisionMPV is a home-theater player built on mpv, and it is **free to use**. It runs on computers, TVs and phones: **Windows, macOS (Apple silicon / Intel), Android TV, Apple TV, iPhone / iPad and Android phones / tablets**, and Xbox through the Microsoft Store. It turns the films at home into a poster wall and plays them with the best picture and sound your setup allows; drive it with a remote, keyboard and mouse, or your phone. Every platform shares one version number and keeps getting updates.
 
-> Current release: **v1.39.6** (Windows, macOS; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
+> Current release: **v1.39.7** (Windows, macOS; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
 
@@ -221,8 +221,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 
 | Platform | File | Release page | Notes |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.6.exe` | [v1.39.6](../../releases/latest) | Installer |
-| Windows 10 / 11 x64 | `VisionMPV_v1.39.6.zip` | [v1.39.6](../../releases/latest) | Portable zip, unzip and run |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.7.exe` | [v1.39.7](../../releases/latest) | Installer |
+| Windows 10 / 11 x64 | `VisionMPV_v1.39.7.zip` | [v1.39.7](../../releases/latest) | Portable zip, unzip and run |
 | macOS (Apple silicon) | `VisionMPV_v1.39.6_macOS_arm64.dmg` | [v1.39.6](../../releases/latest) | Notarized by Apple |
 | macOS (Intel) | `VisionMPV_v1.39.6_macOS_x86_64.dmg` | [v1.39.6](../../releases/latest) | Notarized by Apple |
 | Android TV | `VisionMPV-AndroidTV-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | Big-screen TV app with a native 4K interface |
@@ -266,7 +266,7 @@ They work as standalone players, connect to VisionMPV on your PC to browse the P
 Each file's SHA-256 is shown next to its name under Assets on the release page; check that it matches after downloading. Use PowerShell on Windows and Terminal on Mac:
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.39.6.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.39.7.exe -Algorithm SHA256
 ```
 
 ```bash

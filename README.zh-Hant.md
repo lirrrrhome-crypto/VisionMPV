@@ -28,7 +28,7 @@
 
 視界 MPV 是基於 mpv 的家庭劇院播放器，**免費使用**。電腦、電視、手機都能裝：**Windows、macOS（Apple 晶片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手機 / 平板**，Xbox 版已在微軟商店上線。家裡的片子自動整理成海報牆，再用最好的畫面和聲音放出來；遙控器、鍵盤滑鼠、手機都能操作，各平台跟著同一個版本號持續更新。
 
-> 目前發布版本：**v1.39.6**（Windows、macOS；手機和電視版見 [下載](#下載)）。本儲存庫只發布應用介紹和安裝檔，原始碼計畫後續整理上傳。暫未附開源許可證，軟體及素材的使用權限以作者後續說明為準。
+> 目前發布版本：**v1.39.7**（Windows、macOS；手機和電視版見 [下載](#下載)）。本儲存庫只發布應用介紹和安裝檔，原始碼計畫後續整理上傳。暫未附開源許可證，軟體及素材的使用權限以作者後續說明為準。
 
 ## 亮點
 
@@ -217,8 +217,8 @@
 
 | 平台 | 檔案 | 發布頁 | 說明 |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.6.exe` | [v1.39.6](../../releases/latest) | 安裝程式 |
-| Windows 10 / 11 x64 | `VisionMPV_v1.39.6.zip` | [v1.39.6](../../releases/latest) | 可攜壓縮檔，解壓即用 |
+| Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.7.exe` | [v1.39.7](../../releases/latest) | 安裝程式 |
+| Windows 10 / 11 x64 | `VisionMPV_v1.39.7.zip` | [v1.39.7](../../releases/latest) | 可攜壓縮檔，解壓即用 |
 | macOS（Apple 晶片） | `VisionMPV_v1.39.6_macOS_arm64.dmg` | [v1.39.6](../../releases/latest) | 已通過 Apple 公證 |
 | macOS（Intel 晶片） | `VisionMPV_v1.39.6_macOS_x86_64.dmg` | [v1.39.6](../../releases/latest) | 已通過 Apple 公證 |
 | Android TV | `VisionMPV-AndroidTV-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | 電視大螢幕版，原生 4K 介面 |
@@ -251,7 +251,7 @@ TestFlight 版有新版本時會自動提示更新。
 每個檔案的 SHA-256 顯示在發布頁 Assets 裡檔名旁邊，下載後算一下對得上就行。Windows 用 PowerShell，Mac 用“終端”：
 
 ```powershell
-Get-FileHash .\VisionMPV_Setup_v1.39.6.exe -Algorithm SHA256
+Get-FileHash .\VisionMPV_Setup_v1.39.7.exe -Algorithm SHA256
 ```
 
 ```bash
