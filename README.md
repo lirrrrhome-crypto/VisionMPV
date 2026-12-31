@@ -28,7 +28,7 @@
 
 视界 MPV 是基于 mpv 的家庭影院播放器，**免费使用**。电脑、电视、手机都能装：**Windows、macOS（Apple 芯片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手机 / 平板**，Xbox 版已在微软商店上线。家里的片子自动整理成海报墙，再用最好的画面和声音放出来；遥控器、键鼠、手机都能操作，各平台跟着同一个版本号持续更新。
 
-> 当前发布版本：**v1.39.7**（Windows、macOS；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.39.7**（Windows、macOS v1.39.6；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 亮点
 
@@ -219,13 +219,13 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.7.exe` | [v1.39.7](../../releases/latest) | 安装程序 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.7.zip` | [v1.39.7](../../releases/latest) | 便携压缩包，解压即用 |
-| macOS（Apple 芯片） | `VisionMPV_v1.39.6_macOS_arm64.dmg` | [v1.39.6](../../releases/latest) | 已通过苹果公证 |
-| macOS（Intel 芯片） | `VisionMPV_v1.39.6_macOS_x86_64.dmg` | [v1.39.6](../../releases/latest) | 已通过苹果公证 |
-| Android TV | `VisionMPV-AndroidTV-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | 电视大屏版，原生 4K 界面 |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | arm64-v8a + armeabi-v7a |
+| macOS（Apple 芯片） | `VisionMPV_v1.39.6_macOS_arm64.dmg` | [v1.39.6](../../releases/tag/v1.39.6) | 已通过苹果公证 |
+| macOS（Intel 芯片） | `VisionMPV_v1.39.6_macOS_x86_64.dmg` | [v1.39.6](../../releases/tag/v1.39.6) | 已通过苹果公证 |
+| Android TV | `VisionMPV-AndroidTV-v1.39.7.apk` | [v1.39.7](../../releases/tag/v1.39.7) | 电视大屏版，原生 4K 界面 |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.39.7.apk` | [v1.39.7](../../releases/tag/v1.39.7) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入测试](https://testflight.apple.com/join/upbqMNuP) | 推荐，自动更新；安装方法见下 |
 | Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.4-b37-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | 未签名，需自签 / TrollStore / SideStore |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.6-unsigned.ipa` | [v1.39.6](../../releases/tag/v1.39.6) | 未签名，需自签 / TrollStore / SideStore |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.7-unsigned.ipa` | [v1.39.7](../../releases/tag/v1.39.7) | 未签名，需自签 / TrollStore / SideStore |
 | Xbox | 微软商店 | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微软商店搜索「视界 MPV」安装 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 测试版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真实桌面验证 |
 
